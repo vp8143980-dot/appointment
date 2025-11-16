@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointment Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Book Appointment</h2>
+
+  <form action="https://api.web3forms.com/submit" method="POST" id="appointmentForm">
+
+    <input type="hidden" name="access_key" value="c802d7e8-d226-4618-adf1-d4572093a8a9">
+
+    <label>Your Name</label>
+    <input type="text" name="name" required placeholder="Enter your name">
+
+    <label>Phone Number</label>
+    <input type="tel" name="phone" required placeholder="Enter your phone number">
+
+    <label>Email</label>
+    <input type="email" name="email" required placeholder="Enter your email">
+
+    <label>Appointment Date</label>
+    <input type="date" name="date" required>
+
+    <label>Service Type</label>
+    <select name="service" required>
+      <option value="">Select Service</option>
+      <option value="Car Rental">Car Rental</option>
+      <option value="Taxi Booking">Taxi Booking</option>
+      <option value="City Tour">City Tour</option>
+      <option value="Pickup & Drop">Pickup & Drop</option>
+    </select>
+
+    <label>Message</label>
+    <textarea name="message" placeholder="Type your message"></textarea>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <p class="success" id="successMsg">Thank You For Pandey Tour & Travels Visit.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
